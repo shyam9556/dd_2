@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sreeshakti Imitation | Premium Jewellery</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#c6a55d",
+                        "background-light": "#ffffff",
+                        "background-dark": "#111111",
+                        "typography": "#222222",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .serif-heading {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .zoom-circle {
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            overflow: hidden;
+            z-index: 20;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light text-typography font-display overflow-x-hidden">
+    <!-- Top Navigation -->
+    <header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-[1320px] mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-8">
+                <a href="#" class="h-16 flex items-center shrink-0">
+                    <img src="logo.png" alt="SREE SHAKTI PAYAL"
+                        class="h-full w-auto object-contain mix-blend-multiply" />
+                </a>
+                <nav
+                    class="hidden lg:flex items-center gap-8 text-xs font-semibold uppercase tracking-widest text-typography/70">
+                    <a class="hover:text-primary transition-colors" href="#">Collections</a>
+                    <a class="hover:text-primary transition-colors" href="#">Bridal</a>
+                    <a class="hover:text-primary transition-colors" href="#">Craftsmanship</a>
+                    <a class="hover:text-primary transition-colors" href="#">About</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="material-symbols-outlined text-typography hover:text-primary">search</button>
+                <button
+                    class="bg-primary text-white px-6 py-2.5 text-xs font-bold uppercase tracking-widest rounded-sm hover:bg-opacity-90 transition-all flex items-center gap-2">
+                    <span class="material-symbols-outlined text-sm">chat</span> WhatsApp
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- 1. HERO SECTION -->
+    <section class="relative min-h-[90vh] md:min-h-screen w-full flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/10 to-black/60 z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-[50%_15%]"
+            data-alt="High-end fashion model wearing luxury gold necklace set"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD8NSVYRIlz3ZAnMxo7mFZ-rwPHqsAcm4oC0OEDzhjdbTzcZtke8jyTYiuT9azS-Q8OOf6OvfVsNwW7bBPfeC28prl6-IfJvCeMPzrt51DKmZpL0y6nv_DfMIo4xk-O3ARnzbnuXExwnnI0Y-6yZ-Twz-gpKWJYDqzv9hW_Xat83mOoq0IiHzNUZqi2DeAu5PtJxe-v43d0wvR4QhPVvSHD_Sfi2eHkU58DhoJpXhebaBn7PlqtpDGZTDNOuEdJHnJOZgO_fuIbNr5W')">
+        </div>
+        <div class="relative z-20 text-center text-white px-4 max-w-4xl pt-20">
+            <h1 class="serif-heading text-5xl md:text-8xl font-bold mb-8 leading-tight drop-shadow-lg">SREESHAKTI
+                IMITATION</h1>
+            <p class="text-lg md:text-2xl font-light mb-10 tracking-wide opacity-95 drop-shadow-md">Crafting Elegance
+                for Every Woman</p>
+            <button
+                class="bg-primary text-white px-10 py-4 text-sm font-bold uppercase tracking-[0.2em] hover:scale-105 transition-all shadow-xl shadow-black/20 border border-primary/20 hover:bg-opacity-90">
+                Explore Collections
+            </button>
+        </div>
+    </section>
+    <!-- 2. SIGNATURE COLLECTION FEATURE -->
+    <section class="py-[120px] max-w-[1180px] mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center gap-20">
+            <div class="lg:w-1/2 relative">
+                <div class="aspect-[4/5] bg-gray-100 overflow-hidden">
+                    <img class="w-full h-full object-cover"
+                        data-alt="Model in elegant traditional attire wearing bridal jewellery"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTAk1b2rnnBndY-ePdt0hVdjVfHej7FeBuEKFbh9PutSpX655G4GdGWaqB7Ce5deYhjgCOpef4wN0oSSl5r7u9XJ6erxtDfGBUGpsR7qTvOOIylEupzmO9yR90QqBrks-p65ASvATxNL_xyt4XmWXfXcIA9zZvaKYOOpGGnmwp7oWYRWVIkfKpz2kONDvibPi2QtKV-T_peS-4yEjJamnsnyVXdduXwhZaX6kdVAIlFNtvfCJ1PxgaKpfvqcNd-LtujJdKjUSraj3u" />
+                </div>
+                <!-- Overlapping circular zoom -->
+                <div class="zoom-circle -bottom-10 -right-10 lg:right-[-40px]">
+                    <img class="w-full h-full object-cover scale-150"
+                        data-alt="Close up detail of intricate gold necklace craftsmanship"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6XeXNqR0lK1pYrjguGkTk-OHQiUAUsCIdmx5jdx4hLGRsKaxSwMr1zbP5Um9gMIMEmFgRODamxhi0dNFE9-DH1izDwQ3y2UtHIYsQgnoJI3a9y-kHgy1hSM3zszTcyUARA9S1feVqLuclokw16-wvh14btHEctJ_cUuKcOxK19Qes9ef7jJwWIbjmrzprtH_J6rWE7XZCL7NqESYRKecTWjvnKVyzr5Z2hlhRjxlvesXYMvs44CsFuGhalfrsp5ndIumO49umNUPG" />
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <h3 class="text-primary font-bold tracking-[0.3em] text-sm mb-4 uppercase">Signature Series</h3>
+                <h2 class="serif-heading text-6xl font-bold text-typography mb-8 leading-tight">GLORIA</h2>
+                <p class="text-typography/70 text-lg leading-relaxed mb-10">
+                    An Exotic Precious Jewellery Collection. Experience the pinnacle of design and detail. Each piece in
+                    the Gloria collection is a testament to our dedication to perfection, mirroring the brilliance of
+                    high-end diamonds with artisanal precision.
+                </p>
+                <a class="inline-flex items-center gap-4 text-primary font-bold uppercase tracking-widest group"
+                    href="#">
+                    View Full Collection
+                    <span
+                        class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- 3. EDITORIAL BRAND STORY -->
+    <section class="py-[120px] bg-background-light">
+        <div class="max-w-[1180px] mx-auto px-6 flex flex-col lg:flex-row-reverse items-center gap-20">
+            <div class="lg:w-1/2">
+                <div class="aspect-[3/4] overflow-hidden grayscale">
+                    <img class="w-full h-full object-cover"
+                        data-alt="Elegant woman posing with modern minimal jewellery"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuHBoxGNL4MxFW-wc17zMgOPKDh_XZoDbjN6PZJfAN88T_CWcgLzWefxQTnWTXt1byvHq2E-S9B-jr5u-R4VejDGCwVNxUdJgMY6vMDHR3AkBsFh-iORkVgTNzN7Apkg_qyhNLkZDsAXhuiIre-VtS5ABNg-CuuJ9g6rnV2sBVyPoKME_BiJkmMtlTLrCdoFJ7meXAarKJAb9EofPE1NdjV6-315TwSAz8PO8v5BBxd98i_pUGMS30WM0lj0c-xa1sT30fSMJePdWC" />
+                </div>
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="serif-heading text-5xl font-bold text-typography mb-8">Legacy of Craftsmanship</h2>
+                <div class="w-20 h-1 bg-primary mb-10"></div>
+                <p class="text-typography/70 text-lg leading-loose mb-8 italic serif-heading">
+                    "We don't just create jewellery; we preserve the art of adornment for the modern muse."
+                </p>
+                <p class="text-typography/70 text-base leading-relaxed mb-10">
+                    Our story is one of dedication to the fine art of imitation jewelry, blending traditional techniques
+                    with modern aesthetics. Sreeshakti Imitation has spent decades refining the process of creating
+                    pieces that carry the weight, shine, and emotional resonance of heirlooms.
+                </p>
+                <button
+                    class="border border-primary text-primary px-8 py-3 uppercase tracking-widest font-bold text-xs hover:bg-primary hover:text-white transition-all">
+                    Our Heritage
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- 4. CAMPAIGN IMAGE -->
+    <section class="relative h-[600px] w-full">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-fixed bg-center"
+            data-alt="Luxury jewelry display in a boutique setting"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaEeMyaGEbZnneMfr8wsA7lCGDvw2thZrS2G2WcUqp8BuFovUNMVKdqwGffEFzZktrZlOHmZGLJtOlJSXie5uS5l57xFfnOr_GDmLMGd0wzwdP_Bcu5_nVQLuasu-myFcPerYI0DFMtFzZ2cm4AeHthSrx7q05KLsXb5FzHcAs6Rj9e4pSpWYh6JD5yNqrA9PMtlkrqoLhgtqOxlHcNvvlTPSBu5clwYA3ax_WK2TK50CwJHdpeN5RZ-GpVjDbzGayQt_sFe5_e2oF')">
+        </div>
+        <div class="relative z-20 h-full flex items-center justify-center">
+            <h2 class="serif-heading text-white text-4xl md:text-6xl text-center font-bold tracking-tight">
+                The Art of <span class="italic font-normal">Imitation Jewellery</span>
+            </h2>
+        </div>
+    </section>
+    <!-- 5. TEXT + IMAGE -->
+    <section class="py-[120px] max-w-[1180px] mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="order-2 lg:order-1">
+                <h2 class="serif-heading text-5xl font-bold mb-8">Designed for the Modern Woman</h2>
+                <p class="text-typography/60 text-lg mb-8 leading-relaxed">
+                    Versatility meets luxury. Our pieces are crafted to transition seamlessly from boardroom elegance to
+                    evening glamour, ensuring you never have to compromise on style.
+                </p>
+                <div class="flex flex-col gap-6">
+                    <div class="flex gap-4 items-start">
+                        <span class="material-symbols-outlined text-primary">diamond</span>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-tighter text-sm mb-1">Premium Stones</h4>
+                            <p class="text-typography/50 text-sm">Hand-selected AAA grade zirconia for maximum
+                                brilliance.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4 items-start">
+                        <span class="material-symbols-outlined text-primary">auto_awesome</span>
+                        <div>
+                            <h4 class="font-bold uppercase tracking-tighter text-sm mb-1">Anti-Tarnish Finish</h4>
+                            <p class="text-typography/50 text-sm">Triple layered gold plating for long-lasting luster.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 lg:order-2">
+                <div class="aspect-square bg-gray-50 overflow-hidden rounded-xl shadow-2xl">
+                    <img class="w-full h-full object-cover"
+                        data-alt="Close up portrait of a woman wearing modern gold earrings"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzVHpo3JwGqA4xVvnpH2F3_az407Mbl_ttllYLBIL23LHDCbjhJIIUx3wO9lBeZN-5tAByse9Z9W3lkBvVj6iG7wyqf-AH38J2fubj_U2xwjDmtDxknN5FRfJLvHuaOC2PuZBn-Hyz0TlKkvAIws-fNil_NJOfO7BEw-m641sxIBf3L_-0F1Lpk2nxsco8PfZ1Rgn3_CHq538c8z1OAriy5Vc7Qt43JVYRHONdZv7O_42ytoQXa7gtbMfleLojL93n-SFX_74aqA4a" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 6. COLLECTION SHOWCASE GRID -->
+    <section class="py-[120px] bg-background-light">
+        <div class="max-w-[1180px] mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="serif-heading text-5xl font-bold mb-4">The Collections</h2>
+                <p class="text-typography/60 uppercase tracking-[0.3em] text-xs">Curated for every occasion</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Category Cards -->
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Luxurious diamond style necklace on display"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrPvYaGUrBVyZFFTb9ePQn5nuhvXM3q1-4q5nXtSbHzxBLqqVIhWeKLb0byH6oqCgeHUOFD1r7GvslFZoqdDsiWu6EEXhGBkKrpSUUZul23SKl4RJAl4ynfhsNbDSf8aQBTIam65Eo0oX8Y0u4o9KSxVLXzGZYTIdjravm9AnwyrnUT9jl-5kom2EfkFftah2ZzDfTRlEDsoNx3Acx6b5hi4aMsO2MawdZqRzJwC1kKmLOg-UyNwVXTMf61hG00ZGlJxKDlHG_JqWP" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Necklaces</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Elegant gold earrings with pearls"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLEx9O5cHn-JebItgTt9ThbzQqErHWgYlOVERP4VITcc7FJ9m48bGGw4VcQkj_e3YOZc77hxeSt6vZChAPRP8Y_nJzvNj9brzlpegeRxPUAG3tECdkmZteeb6tPGrNfSsok6E95qoBvC_pMxX1NfbGA_f0ziz8JccPlwxWgj-UtbaB9ot5Vf4ixtgFRZdSdHU5b-yasr48MGrXN1pwQHMwWmV11UdfPrHz3xNOlZxMkTDRm_DcJjbZt2HoQrKGVgLbTboc0HcEWKkI" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Earrings</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Set of traditional gold bangles"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKPJ6nzHDnrbEEviv2XFRrxNoHGKH9RrtiKvVWURYcMxhFohnTy47RTENLZ-M_anJGFC1XxKYqfoLnLybb1wHPjrx5JtGNFST7AQYWRACoILpIZdRAX2A_3GVDEDM1OrY8CpBRkBSAtunb6N7hxTwMHce-S4wSKeOPikG3xyfZ5BkRHeLBxTzIwJ2iS_jyPWJQcsbOqRL5tpAvxapKVl6bFIobZLeEjnKeREqikQe9p1Bmx_2uJpQ7WO6uKjhniD2ZyzxQd3-8Sc-B" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Bangles</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Ornate temple jewellery with rubies and emeralds"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQIs2pRF9k1GAvDTmbEcBJUX6Uk0E5HlZE1ai1PIhLYQcXokoo0_LWeD4-vqRFsap-gZ8JieHG4cS_8qynHC5ng-oItTJFAptEvU4_UiLs5ZBNGIltfT1brUWOQ8TPDbIlxmLv5lR0SD_D1buttnvHbEYCN4yOlKIElB9dS9lLvKuBpFKA7KwqhWttrl5Xrh19bkvSvKvVuL7WeKW8pTA7lSpSBqPXV9ZZn2EqFgFGPcixpUdP_o9nLIzbac7Z7GM3w2IPydoJDoPJ" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Temple</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Heavy bridal choker necklace set"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY5OWWCOtuQhi8lP2zx1WSiC73UdSssjH-O_gz7O4oeHOJ5vNcrZT8PILdwU7jTTUEA7kqcmlr_0qxna8har2gWP3_o_-oCAnPlJIW6tcw5OSXO8SEdVuLcWRvbnyMDdcL_mgweq-8iw_P8qm9SQd3uvwUSFN4sfvvesfTaclpx_NaKSxR3ZUrUembBoQXRsRJuX5mh0fH9if1pFPZN8p-RlJ4GcBqnD6tzNb8mxB0hXJfkFY59HCzB8tkIUKUFbW9cOqp3eWZohLo" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Bridal</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+                <div class="group relative aspect-[4/5] overflow-hidden">
+                    <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                        data-alt="Minimalist daily wear jewelry set"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuApKQGncw08FmJkzJ9VwLXzSwDGhkfzYZw9-GUcTCql_F4u7y1CGQ6IctM0P2MvxFJukCy79HBdpNejnsJAOS7mJOjvXWg0lBs7PU4qjejcfcBcnsWWyjovuDQFx7xFP4SKpLC7uyt0edlqnGcL54GbugJrJL5_OjAwncN0S0aPlgIzXWhInW2nsreE3QxwLaQ_YW2Hkn-U7dTmH-qMav53s2QRu_oDU8g9a1CKvLOPeytdjzsQI3poySDp2zB8lilE3vZVM1FrPtvh" />
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+                    <div class="absolute bottom-10 left-10">
+                        <h3 class="serif-heading text-white text-3xl font-bold mb-2">Daily Wear</h3>
+                        <p class="text-white/80 text-xs font-bold uppercase tracking-widest">Shop Collection</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 7. SIGNATURE HIGHLIGHT (Aman Style) -->
+    <section class="py-[120px] bg-background-light overflow-hidden">
+        <div class="max-w-[1180px] mx-auto px-6">
+            <div class="relative flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-3/5 relative">
+                    <div class="aspect-video overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="High fashion campaign of model with jewelry"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCB8-Rq-nQn6Wwe9u8ZBtYffCp62W2TrjhkQLBw7YS68GXApsKWnsuUdJPwmTzjrluTLD62AXW1TfFkJyxm9m_plkAsMxQWexg2VAxURsnQhCeaIszVmqzpKd-pghmbpMRoDtxXmfQ1WbT108X50KQpToL86hbXm3xvMiOmuPERMqeMtabcYgyl1P1ApZWWPVRipEjl0stHvqAYZHoLJQvcCB788lTCikzdnQDAsMTI5Nmo1e1ZVnnIszylRNJjT4gbhHjGURdo7Gp" />
+                    </div>
+                    <div class="zoom-circle top-1/2 -right-20 transform -translate-y-1/2 border-primary border-4">
+                        <img class="w-full h-full object-cover scale-125" data-alt="Close up zoom of gemstone detail"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT5UuMwzDdu4-fSCD3rmi_gXb78xfGXO6R7f1WaZ6nf_8vm9I2KzEdf78gnm3z8Cvv47s_APWa_LxTyh9VlgmflUrP-GmTysDKEbNoq2N46LVi_EM-pAjPE9-Uh8rPilb6kDi6n6CVu8XYGwucTKZYRy2SgTr9LCbAbq2xvoKf2dW3zo0X6YKKLVGqWo7quK886m7G-5aHpHq3cMJdXBUnBv-fL0XwzifgrZaCrKNx7Vc3qDb1xvhUzB4rsWhIknqgRWrbnDzwGWID" />
+                    </div>
+                </div>
+                <div class="lg:w-2/5 pt-12 lg:pt-0">
+                    <h2 class="serif-heading text-4xl font-bold mb-6">Exquisite Brilliance</h2>
+                    <p class="text-typography/60 mb-8 italic">Defined by light, designed for life.</p>
+                    <p class="text-typography/70 mb-10 leading-relaxed">
+                        Our premium craftsmanship captures the soul of authentic jewels. Each facet is hand-polished to
+                        ensure that Sreeshakti pieces reflect light with unparalleled intensity.
+                    </p>
+                    <button
+                        class="bg-typography text-white px-10 py-4 text-xs font-bold uppercase tracking-widest hover:bg-primary transition-colors">
+                        Discover More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 8. PRODUCT PREVIEW -->
+    <section class="py-[120px] max-w-[1320px] mx-auto px-6">
+        <div class="flex items-end justify-between mb-12">
+            <div>
+                <h2 class="serif-heading text-4xl font-bold mb-2">New Arrivals</h2>
+                <p class="text-typography/50 uppercase tracking-widest text-xs">Fresh from the atelier</p>
+            </div>
+            <a class="text-primary font-bold text-xs uppercase tracking-widest border-b border-primary pb-1"
+                href="#">View All</a>
+        </div>
+        <div class="flex overflow-x-auto gap-8 pb-10 scrollbar-hide no-scrollbar">
+            <!-- Product Card 1 -->
+            <div class="min-w-[320px] group">
+                <div class="aspect-[3/4] overflow-hidden bg-gray-50 mb-6 relative">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Modern geometric gold earrings"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_SIXI_ROSHYc6xoF7EiLtc8F_Zm8QT2g-GW1nwJX0rtZXXQYXP5Jwx2K3Tp-WxPWGnreBaPOJ2Q0eQExJaixab5fO9tljBFcSc0MHWEDovcCcjqajzfUuZkcwe_qBz8YOg9KqYqN3tN2Nj4IqgXB-KOM1f7D5ThB77ESgDEK4MdP7VhDcKXMGYkWEjWeoGZ6_JDnk-xCIsanoYJUQwluTQLD-3CnBjsqWvH_3mgoaa8WUPw-icnVCECOqQgd_HgnrWnRCQ_qehBS5" />
+                    <div
+                        class="absolute top-4 left-4 bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-widest">
+                        New</div>
+                </div>
+                <h3 class="font-bold text-lg mb-1">Aurelia Studs</h3>
+                <p class="text-typography/50 text-sm mb-2">Modern 24k Gold Finished Earrings</p>
+                <p class="text-primary font-bold">₹2,499</p>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="min-w-[320px] group">
+                <div class="aspect-[3/4] overflow-hidden bg-gray-50 mb-6">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Traditional gold choker set"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCky0ABjDZrBVZQa-l14zyCDzNp0REELVMPhzSfddstdfRpsRjoP-wIZIUPsPkU7wdqbTG5Q7nt4DS32MHBMyKxOxyAd2raWKEvF8BDJRcE0TTVJCxG0Ka7RVE1HziSzl1LZThRca0VwPtWzQx0t721vI0eo17J9j1m7SXpWKFw8dFwPT3UqyTNK8YwXLg8hceo2FPGOeqa-NADGdhYn5HZpPYeihvqNQ6Fs7vTGbbK-SE5OKDW0UuCOqgVgRbXtKvUJZ66Njd_fsoC" />
+                </div>
+                <h3 class="font-bold text-lg mb-1">Meera Choker Set</h3>
+                <p class="text-typography/50 text-sm mb-2">Traditional Kundan Craftsmanship</p>
+                <p class="text-primary font-bold">₹8,999</p>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="min-w-[320px] group">
+                <div class="aspect-[3/4] overflow-hidden bg-gray-50 mb-6">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Rose gold finish necklace"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj7dP1C78p-2jkbyczxnSiuAOM6Odu5OQ-O0meo-PfGaphyfQKt7Ym35YZVT-ohQBHigxngzhdr2q-kr8QkEkr0Y6Z35Xk9hseAX-5dyis4nc1WX05VgFPjx8PYtC1S3DnKesdbtoqFAdkNmHsNTBvG1xT8929wbNOBAOsedLO03hw8f-Hg9Swp9CTYiLEySiBUvCtIw2au0eA-audJGJYZGJxS88UirjXTizi4fut5ZRWeNe4rN41UV90OsG4HqrxmjjCdvaebHx7" />
+                </div>
+                <h3 class="font-bold text-lg mb-1">Eclipse Pendant</h3>
+                <p class="text-typography/50 text-sm mb-2">Contemporary Rose Gold Finish</p>
+                <p class="text-primary font-bold">₹1,799</p>
+            </div>
+            <!-- Product Card 4 -->
+            <div class="min-w-[320px] group">
+                <div class="aspect-[3/4] overflow-hidden bg-gray-50 mb-6">
+                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        data-alt="Matte finish gold bangles"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDV91L4YP7HomR-GXubl7-Ln7K_Lay_aiOkq9xZxr2xOZRUrCRRIu9oVG89RFf9iGNHK6l6JHeXjm0bV8sm6e6XqYbEH6PnV9KzTutzqVKCUlW5PldQIeQ_LDYrJMNRn6joJ8GVsthL9eFBCiDXtGLqcEAX7_Zp8wn0grPC__vkatmkM-zOOa4OJav39FI8OZdgtUHHVsUUcoM-YP1R9QacRLm50uYXc6RbsdUPHwzxinQpwABClS5EvWEbidZ-160iQ5ri_B2j7qbD" />
+                </div>
+                <h3 class="font-bold text-lg mb-1">Veda Bangles</h3>
+                <p class="text-typography/50 text-sm mb-2">Set of 4 Matte Finish Gold Kada</p>
+                <p class="text-primary font-bold">₹4,299</p>
+            </div>
+        </div>
+    </section>
+    <!-- 9. CRAFTSMANSHIP (DARK) -->
+    <section class="py-[120px] bg-background-dark text-white">
+        <div class="max-w-[1180px] mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div>
+                    <h3 class="text-primary font-bold uppercase tracking-[0.4em] text-xs mb-6">Behind the design</h3>
+                    <h2 class="serif-heading text-6xl font-bold mb-10 leading-tight">Masterful Artistry</h2>
+                    <p class="text-white/60 text-lg leading-relaxed mb-10">
+                        Our artisans bring decades of experience to every piece. From hand-setting each stone to the
+                        final polishing, the process is a labor of love and precision. We use high-grade alloys and
+                        multiple layers of precious metal plating to ensure longevity.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 border-t border-white/10 pt-10">
+                        <div>
+                            <span class="text-3xl font-black serif-heading text-primary block mb-2">24+</span>
+                            <p class="text-white/40 text-xs uppercase tracking-widest font-bold">Hours per piece</p>
+                        </div>
+                        <div>
+                            <span class="text-3xl font-black serif-heading text-primary block mb-2">Hand</span>
+                            <p class="text-white/40 text-xs uppercase tracking-widest font-bold">Crafted precision</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden">
+                    <img class="w-full h-full object-cover grayscale transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-110"
+                        data-alt="Jewelry designer working on a detailed gold necklace"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuClH6DQd_P-LYXO0geZ_Idl3q6hAC3dHH1wwxU9q66fSE3J7dUjVP44KqxLSbtjWrW1gm76H3YbvU8G1wYu1m6vboSal1Gyk_kVDkrMVRfC0-I42fI5rU28dq0JOpiTkteuELHm9g5ABunyx3iGgkpGIMJ55K9FrtIVlHWvb6CzBArYsB6AyNE3j8Unz8BBfCBLmr30csXDUTkw_3E7cRCD5Kjgt2cwHnOSqCpMJFjFb5v-DxCd85SuP3WANJ2vxDxIgBivnEjad1ZJ" />
+                    <div
+                        class="absolute inset-0 bg-primary/20 mix-blend-multiply opacity-0 group-hover:opacity-100 transition-opacity">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 10. BRIDAL COLLECTION -->
+    <section class="relative h-[800px] w-full flex items-center justify-center">
+        <div class="absolute inset-0 bg-black/30 z-10"></div>
+        <div class="absolute inset-0 bg-cover bg-center"
+            data-alt="Stunning Indian bride adorned with heavy gold jewelry set"
+            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDR8jvvTs8vdKQIMrxT8kX0f7pWiCprnluVnfZWQ90QriAu0ol_wxUvnX3JclehIaiWBaKZ822aHv2I_BpAR0go12s5pdHqeWnu5AtOkRAM0xufenzVuD2KwgFDe9hyOX1ACGd3XH5CwBM3UBwAxDSypqNOgOLJl303EyK1D0UJG2S575QsgT86a-69FWHXl-DQWzTNXkdOreErMf4I8OGePmJeuzgENifrkbZmvXo5UlA-ZrfmkHaUzFEUYAQYOCfzubhVp0pRZJK9')">
+        </div>
+        <div class="relative z-20 text-center text-white px-6">
+            <h4 class="uppercase tracking-[0.5em] text-sm font-bold mb-6">The Royal Wedding Edit</h4>
+            <h2 class="serif-heading text-6xl md:text-8xl font-black mb-12">Bridal Royal Collection</h2>
+            <button
+                class="bg-white text-typography px-12 py-5 text-sm font-bold uppercase tracking-[0.2em] hover:bg-primary hover:text-white transition-all">
+                The Bridal Concierge
+            </button>
+        </div>
+    </section>
+    <!-- 11. INSTAGRAM GALLERY -->
+    <section class="py-[120px] bg-background-light">
+        <div class="max-w-[1320px] mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="serif-heading text-4xl font-bold mb-4">Follow the Journey</h2>
+                <p class="text-primary font-bold uppercase tracking-widest text-xs">@sreeshakti_imitation</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-2">
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Social media post of luxury gold necklace"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBGr0FjU0KfreQ4gd_k-omkwbNPGXW961cdrFI2k9a3dfATcXVdyP0S76_Sm_0kbqVuyCuRa2kWd9NGcpHA4EKcN4wcgoEe340nkeSa4GYWN9yhaoqfqfcBWbKsfsSP2N4FNBS0H6rF0s6xrdeIDjOPz_j74DfMjwznrtqfqSRwELJgG2CxqAmXw0rtA1iIUzDcA01mTqPujXNXW0E5UUJ7RtfleMclhyND_gZwe34-AlViK2_h27YPU92ExRnoeRnaRwXzqQYn_mT" />
+                </div>
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Close up of bridal ring detail"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmXXX2PHIVGwRN3NN2I-TZniaeGKVmjyeU9dKekULArfDEIKXI9LGUQyRcGX2_kOkHRwW0j3ukNZcWAoYKxRjNwncLZonlKgBJAZCu-FviOwnipo86PMmBqojZOw1VotdSIcBiQRUzz57swXWqNWaQ9MjKn-Vf2M2z_TmsKaTtKE0ZNt1cJrbonoHn1zQw-M9utCQecWaYk1zYTASgXBWQXgqsoyrCrl2ZsjogYLV_2CxOZWnExT2-OIZBNbnuIN0PvMVy_U2CYyTm" />
+                </div>
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Elegantly displayed earrings collection"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8Bwte_tqxyPmn4NohYFbnMoCqvHZJxfDx7tCexcMltJ72UkG0dUduZB0ENc1ySllsToVaPqwS1a__dszw7yMuVIcQ0gcyWJHPW9DJh0jcOpKiSiw_pvLxWfycjkYtrtfr5FVcjn8Q7x5jMnKCU5eeX_MFZ7AdQpXp-N0sxov6sSSSfIMs9rN-SUN10SnZWwSQBA_BrYL2fI8gXv0SFSS9MlYqle0F4CsGKaBgU08V7BrhdCUeKTudqY9Ju3cac-NNHbpb7fLX1tmD" />
+                </div>
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Model posing with luxury jewelry"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDk70yx59W7gRdzOa98YQnrbNbb7Jn7V0GaH9mC6hrT_ieMjGqX41Ew2rhCGIuZiEvxA-iOQlcTCPwjkbT_YvmiCGlM_wMRFhwS-KE1C4zU6QdZ9OOgJsYn4ksWyZ9wcN6ltVzY_Fjk_fbvbX2RkLVR08XdCLNm7UL6DB72wTDdd5HSCmbH1MoQjw0-K4TTbElazQAOcDj4sUUwCrvounDh10lImPEu3SI3hLrr0Q40ZceL-S9hh9CKmfl244Li8lvjUE4UBOIjOdQ" />
+                </div>
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Jewelry flatlay with flowers"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF-0o4tYcp-Zz_fW69yaN1uVaKoI6l7DKbeKUlHKNjYbd_R_YyTthKCdUdfSVuhCRX3QRu-KkUvPprgH8bTp2U2lQ4QqiBt-DUum4D93IpjWR1TbHb6Tv1o-oB72sOMJXdlm7clNaE9pNgTMmR2Elqm_43q2UE-EDCekjx-b1f45UcWKXlqB09mAn4yZqN3Sulb1e0MxDz0Sp2flFUhzZQXlcODimxlY-TnVxAP9l-LlH4oRj_8G-iMhSZwf5czLRptFNNUCcMG1w-" />
+                </div>
+                <div class="aspect-square bg-gray-100 overflow-hidden"><img
+                        class="w-full h-full object-cover hover:opacity-80 transition-opacity"
+                        data-alt="Portrait of woman in gold accessories"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQcpXX0He07ayeBlqJpovdnQ53cWpLugVq19QGbBbUzQkQPRIyd6HmSyD0aubxluiWeNnF3MvfPJ2bstOSiuyZaUW38moF3YwLxt6AduaaarXwu0fuPvPIG_G9KiozTfzS3rYX7GqhNx4KLj9skLMPj9Tzk57bBX3qMZKUAmQVyzrLDF8LViCFotRIBc4uPvdFbOjGPevUp_ae0P3RTnoCdUpgAaoaCz6Q_-30VhA5yvCBWMtrSlNGXaLxqrUqmrB3XiVvsJTS5wZZ" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 12. FOOTER -->
+    <footer class="bg-background-dark text-white pt-24 pb-12">
+        <div class="max-w-[1180px] mx-auto px-6">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-20">
+                <div class="lg:col-span-1">
+                    <h2 class="serif-heading text-3xl font-bold mb-8 tracking-tighter">SREESHAKTI</h2>
+                    <p class="text-white/50 text-sm leading-relaxed mb-8">
+                        Crafting elegance since 1995. Premium high-end imitation jewellery designed for the discerning
+                        modern woman.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary hover:border-primary transition-all"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-primary hover:border-primary transition-all"
+                            href="#">
+                            <svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-primary">Collections</h4>
+                    <ul class="flex flex-col gap-4 text-sm text-white/50 font-medium">
+                        <li><a class="hover:text-primary transition-colors" href="#">Bridal Couture</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Daily Elegance</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Antique Gold</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Stoned Jewellery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-primary">Client Care</h4>
+                    <ul class="flex flex-col gap-4 text-sm text-white/50 font-medium">
+                        <li><a class="hover:text-primary transition-colors" href="#">Track Order</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Care Guide</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Returns &amp; Exchange</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold uppercase tracking-widest text-xs mb-8 text-primary">Newsletter</h4>
+                    <p class="text-white/40 text-xs mb-6">Subscribe for exclusive collection launches.</p>
+                    <div class="flex border-b border-white/20 pb-2">
+                        <input class="bg-transparent border-none text-sm w-full focus:ring-0 placeholder:text-white/20"
+                            placeholder="Email address" type="email" />
+                        <button class="material-symbols-outlined text-white/50 hover:text-primary">east</button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] font-bold uppercase tracking-widest text-white/30">
+                <p>© 2024 Sreeshakti Imitation Jewellery. All Rights Reserved.</p>
+                <div class="flex gap-8">
+                    <span>Terms of Service</span>
+                    <span>Accessibility</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
